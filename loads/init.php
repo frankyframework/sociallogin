@@ -10,7 +10,7 @@ if (function_exists('bind_textdomain_codeset'))
 
 
 
-$MyMetatag->setJs("/modulos/sociallogin/web/js/ajax.sociallogin.js");
+$MyMetatag->setJs("/static/".getCoreConfig('base/debug/cacheversion')."/sociallogin/web/js/ajax.sociallogin.js");
 
 if($MySession->LoggedIn() && $MySession->GetVar( 'social' ) == false)
 {
@@ -30,5 +30,5 @@ if(in_array("google", $socialProviders)) {
     $MyMetatag->setCode("<script src=\"https://accounts.google.com/gsi/client\" async defer></script>");
 }
 
-$MyMetatag->setCss("/modulos/sociallogin/web/css/sociallogin.css");
+$MyMetatag->setCss("/static/".getCoreConfig('base/debug/cacheversion')."/sociallogin/web/css/sociallogin.css");
 ?>
